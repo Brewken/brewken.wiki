@@ -48,6 +48,8 @@ Now get things set up on your local machine:
     $ cd ..
     $ git remote add upstream http://github.com/Brewken/brewken.git
     $ git fetch upstream
+    $ ./configure
+
 
 ## Working on the code
 Brewken aims to follow the standard [git branching model](http://nvie.com/posts/a-successful-git-branching-model/). To fix a but or add a feature to brewken, you'll [create a fork](https://help.github.com/articles/fork-a-repo/) of its repository into your own private repository. Then, create exactly one branch per feature you want to add. It will be merged back to the brewken repository using [pull requests](https://help.github.com/articles/creating-a-pull-request/).
@@ -124,3 +126,9 @@ Then, once all conficts resolved:
 Finally, when you’re ready to submit (obviously change myAmazingFeature to your actual branch name, and remember to have your GitHub credentials handy):
 
     $ git push origin myAmazingFeature
+
+## Building
+    $ cd build
+    $ make
+    ...
+    $ sudo make install
