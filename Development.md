@@ -25,11 +25,13 @@ To build brewken, you will first need to install [cmake](http://www.cmake.org), 
 
 You will also need a compiler for which cmake can generate project files or makefiles, such as g++ or clang++.
 
-## GitHub and Git
-Git automatically adds your name and email address to commits.  You can check it's using the right version of your name and the right email address via:
+## Getting set up on GitHub and Git
+A small aside: you may already know that Git automatically adds your name and email address to commits.  If it's been a while since you set Git up on your machine, you can check it's using the right version of your name and the right email address via:
 
     $ git config --global user.email
     $ git config --global user.name
+
+If you have not used git much before, it is well worth reading [Understanding Git Conceptually](http://www.sbf5.com/~cduan/technical/git/). It is a concise and well-written document about how git operates.
 
 The first thing to do is create a fork of the brewken project, so you've got your own dev area on GitHub.  Once you've done this then you'll have a page https://github.com/yourusername/brewken (but with yourusername replaced by your username).
 
@@ -46,3 +48,79 @@ Now get things set up on your local machine:
     $ cd ..
     $ git remote add upstream http://github.com/Brewken/brewken.git
     $ git fetch upstream
+
+## Working on the code
+Brewken aims to follow the standard [git branching model](http://nvie.com/posts/a-successful-git-branching-model/). To fix a but or add a feature to brewken, you'll [create a fork](https://help.github.com/articles/fork-a-repo/) of its repository into your own private repository. Then, create exactly one branch per feature you want to add. It will be merged back to the brewken repository using [pull requests](https://help.github.com/articles/creating-a-pull-request/).
+
+Specifically, to add make a new branch and start working on it, use the following commands (replacing 'myAmazingFeature' with something appropriate):
+
+    $ git branch myAmazingFeature upstream/develop
+    $ git checkout myAmazingFeature
+
+To locally check in your work:
+
+    $ git commit -am 'Added new class AmazingFeature to implement etc'
+
+This won't pick up new files, unless you already told git to add them, eg:
+
+    $ git add src/WhateverTheNewFileIsCalled
+
+Or if you added several new files, this will add all files newly created since the branch:
+
+    $ git add --all
+
+But, NB, this can sometimes add things you don’t want.  Check with the command below then, before committing, remove anything you didn’t want to add, eg:
+
+    $ git reset src/FileIDidNotWantToAdd
+
+To see which files you have changed in the branch you are working on:
+
+    $ git diff --name-only upstream/develop
+
+To see how much changed in each file in the branch you are working on:
+
+    $ git diff -w --stat upstream/develop
+
+To see what branches exist, and what the currently checked-out one is:
+
+    $ git branch
+
+To see what changed in a given file since the branch was created:
+
+    $ git diff -w upstream/develop -- ../src/TheFileIAmInterestedIn
+
+(The -w option ignores all whitespace.)
+
+To see in summary recent commits in the git tree:
+
+    $ git reflog
+
+To see in detail recent commits in the git tree:
+
+    $ git log
+
+To merge all oustanding changes in from the main project development branch:
+
+    $ git fetch
+    $ git merge upstream/develop
+
+Or you can combine the two commands as follows:
+
+    $ git pull
+
+This also does a commit (which you can see with `git show`), so you don’t need a separate commit afterwards. However, don’t forget to run make again after doing such a merge!
+See more details at https://stackoverflow.com/questions/21756614/difference-between-git-merge-origin-master-and-git-pull.  NB: If there are conflicts, you need to edit the files to resolve them.  If you lose track of which files still have conflicts, type:
+
+    $ git status
+
+Once you have resolved the conflicts in a file (by searching for `<<<<` or `>>>>` and editing), you do:
+
+    $ git add ../src/WhateverTheFileIs.cpp
+
+Then, once all conficts resolved:
+
+    $ git commit -a -m 'Resolve conflicts from upstream/develop merge'
+
+Finally, when you’re ready to submit (obviously change myAmazingFeature to your actual branch name, and remember to have your GitHub credentials handy):
+
+    $ git push origin myAmazingFeature
