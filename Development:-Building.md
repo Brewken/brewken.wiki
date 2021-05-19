@@ -9,4 +9,11 @@ Build is largely controlled by two files:
 * [brewken/src/CMakeLists.txt](https://github.com/Brewken/brewken/blob/develop/src/CMakeLists.txt)
 
 You can find out what other things you can build by running
-    $ make help
+    `$ make help`
+
+## Doxygen
+You can build the source code documentation using [Doxygen](https://www.doxygen.nl/index.html) with the following command:
+    $ make source_doc
+    ...
+You can then open `brewken/build/doc/html/index.html` in a web browser.
+The settings for Doxygen are in [brewken/doc/Doxyfile.in](https://github.com/Brewken/brewken/blob/develop/doc/Doxyfile.in)
