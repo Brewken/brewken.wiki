@@ -126,4 +126,4 @@ Finally, when you’re ready to submit (obviously change myAmazingFeature to you
 
     $ git push origin myAmazingFeature
 
-Next: https://github.com/Brewken/brewken/wiki/Development:-Building
+Next: [Development: Building](https://github.com/Brewken/brewken/wiki/Development:-Building)
