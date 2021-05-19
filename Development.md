@@ -127,8 +127,4 @@ Finally, when you’re ready to submit (obviously change myAmazingFeature to you
 
     $ git push origin myAmazingFeature
 
-## Building
-    $ cd build
-    $ make
-    ...
-    $ sudo make install
+
