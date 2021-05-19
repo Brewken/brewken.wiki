@@ -1,4 +1,3 @@
-# Development: Getting Started
 These notes are written on the assumption that you're developing on Linux.  Developing on Windows or Mac should be pretty similar, but a few of the details might differ slightly.
 
 ## Prerequisites
@@ -127,4 +126,4 @@ Finally, when you’re ready to submit (obviously change myAmazingFeature to you
 
     $ git push origin myAmazingFeature
 
-
+Next: https://github.com/Brewken/brewken/wiki/Development:-Building
