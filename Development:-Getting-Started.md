@@ -9,6 +9,7 @@ To build brewken, you will first need to install [cmake](http://www.cmake.org), 
 * libxerces-c-doc
 * libxalan-c-dev
 * libxalan-c-doc
+* libboost-all-dev
 * doxygen
 * qt5-default
 * qtbase5-dev
