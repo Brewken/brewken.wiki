@@ -1,0 +1,1 @@
+GitHub actions live in [YAML](https://en.wikipedia.org/wiki/YAML) files in the .github/workflows directory of the code repository
