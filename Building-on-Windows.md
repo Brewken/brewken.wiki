@@ -7,4 +7,15 @@ First, you'll need to install some core parts of the Qt framework.  The easiest 
 Qt comes with all sorts of options and add-ons, but fortunately you have a fair amount of control over how much is actually downloaded and installed.  When you get to the "Installation Folder" step of the installer, we recommend you install the most recent LTS version of Qt.  Within this you can choose all sorts of sub-options, most of which you don't need.  If you follow the remaining instructions on this page, and if you are not primarily building on Windows, you just need the MinGW subcomponents of Qt (32-bit and 64-bit).  You _don't_ need any of the things under "Developer and Designer Tools", not even MinGW itself.  This is because there are other, better, ways described below to install what you need (because what Qt offers in its installer is not sufficient).
 
 # MSYS2
-In the interests of simplicity, we suggest you next download and install [MSYS2](https://www.msys2.org/).  In and of itself, it isn't needed for building Brewken, but it makes installing and updating all the rest of the required tools a lot easier, by virtue of providing a package manager (Pacman) and a repository of over 2000 pre-built packages.
+In the interests of simplicity, we suggest you next download and install [MSYS2](https://www.msys2.org/).  In and of itself, it isn't needed for building Brewken, but it makes installing and updating all the rest of the required tools a lot easier, including by virtue of providing a package manager (Pacman) and a repository of over 2000 pre-built packages.
+
+Download and install the latest MSYS2 installer.  At the end, when you run it, you will be in the [Mintty](https://mintty.github.io/) command line terminal.  You rest of this guide tell you how to execute commands in this terminal to install the remaining tools you need.
+
+## Update the package database and base packages
+This is the short version of the instructions on the [MSYS2 home page](https://www.msys2.org/):
+* In Mintty, enter the command `pacman -Syu` and enter `Y` to the question about installing
+* Close the Mintty terminal and open a new one by selecting "MSYS2 MSYS" from the Windows Start menu
+* In the new Mintty, enter the command `pacman -Su` and enter `Y` to the question about installing
+
+# MinGW
+To install from Mintty: `pacman -S --needed base-devel mingw-w64-x86_64-toolchain`
