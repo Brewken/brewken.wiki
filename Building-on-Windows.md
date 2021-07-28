@@ -40,6 +40,6 @@ pacman -S --needed git
 # Xerces & Xalan
 We use these for processing XML, as the built-in XML support in Qt is a bit minimalist.  (See comments in the code for more detail.)  Use the following command to install from Mintty:
 ```
-pacman -S --needed mingw-w64-xerces-c mingw-w64-xalan-c
+pacman -S --needed mingw-w64-x86_64-xerces-c mingw-w64-x86_64-xalan-c
 ```
 
