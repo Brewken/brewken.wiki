@@ -19,5 +19,14 @@ This is the short version of the instructions on the [MSYS2 home page](https://w
 
 # MinGW
 [MinGW](http://mingw-w64.org/) provides a way to use the GCC compiler and related tools on Windows.
-To install from Mintty: `pacman -S --needed base-devel mingw-w64-x86_64-toolchain`
+Use the following command to install from Mintty:
+```
+pacman -S --needed base-devel mingw-w64-x86_64-toolchain
+```
 
+# CMake
+[CMake](https://cmake.org/) is the build system used by Brewken (and Brewtarget).
+Use the following command to install from Mintty:
+```
+pacman -S --needed cmake
+```
