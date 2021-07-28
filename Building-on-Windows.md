@@ -30,3 +30,8 @@ Use the following command to install from Mintty:
 ```
 pacman -S --needed cmake
 ```
+# Git
+No prizes for guessing why you need this.  Use the following command to install from Mintty:
+```
+pacman -S --needed git
+```
