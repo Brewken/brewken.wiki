@@ -17,6 +17,8 @@ This is the short version of the instructions on the [MSYS2 home page](https://w
 * Close the Mintty terminal and open a new one by selecting "MSYS2 MSYS" from the Windows Start menu
 * In the new Mintty, enter the command `pacman -Su` and, if prompted, enter `Y` to the question about installing.  (Do not worry if it says there is nothing to do.  Just proceed with the steps below.)
 
+In case you're wondering, the --needed flag below just stops packages being reinstalled if they're already installed.  Also, if you want to, you can combine all the commands below in the obvious way to install everything in one go.
+
 # MinGW
 [MinGW](http://mingw-w64.org/) provides a way to use the GCC compiler and related tools on Windows.
 Use the following command to install from Mintty:
@@ -35,3 +37,9 @@ No prizes for guessing why you need this.  Use the following command to install 
 ```
 pacman -S --needed git
 ```
+# Xerces & Xalan
+We use these for processing XML, as the built-in XML support in Qt is a bit minimalist.  (See comments in the code for more detail.)  Use the following command to install from Mintty:
+```
+pacman -S --needed mingw-w64-xerces-c mingw-w64-xalan-c
+```
+
