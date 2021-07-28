@@ -15,7 +15,9 @@ Download and install the latest MSYS2 installer.  At the end, when you run it, y
 This is the short version of the instructions on the [MSYS2 home page](https://www.msys2.org/):
 * In Mintty, enter the command `pacman -Syu` and enter `Y` to the question about installing
 * Close the Mintty terminal and open a new one by selecting "MSYS2 MSYS" from the Windows Start menu
-* In the new Mintty, enter the command `pacman -Su` and enter `Y` to the question about installing
+* In the new Mintty, enter the command `pacman -Su` and, if prompted, enter `Y` to the question about installing.  (Do not worry if it says there is nothing to do.  Just proceed with the steps below.)
 
 # MinGW
+[MinGW](http://mingw-w64.org/) provides a way to use the GCC compiler and related tools on Windows.
 To install from Mintty: `pacman -S --needed base-devel mingw-w64-x86_64-toolchain`
+
