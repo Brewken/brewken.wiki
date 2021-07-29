@@ -37,7 +37,7 @@ The first thing to do is create a fork of the brewken project, so you've got you
 
 Now get things set up on your local machine:
 
-    $ git clone https://github.com/yourusername/brewke`
+    $ git clone https://github.com/yourusername/brewken
     $ cd brewken
     $ ./setupgit.sh
     $ cd .git
