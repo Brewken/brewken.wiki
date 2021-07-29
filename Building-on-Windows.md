@@ -17,6 +17,14 @@ Packages come in different architectures, which are reflected in the names - eg 
 
 Pacman has lots of options.  The `--needed` flag we use below just stops packages being reinstalled if they're already installed.  Also, if you want to, you can combine all the commands below in the obvious way to install everything in one go.
 
+If you want to remove a package it's simple.  Eg, to remove package foobar it's:
+```
+pacman -Rns foobar
+```
+
+## Important - read this before continuing
+If you look carefully in the Windows Start menu, you will see MSYS2 actually ships with several different versions of Mintty.  Once you've installed all the packages below, they won't just work "out of the box" in the same terminal that you've been using to do the installs.  Instead, you need to run the version of Mintty appropriate to the toolchain you want to use.  So, if you've installed 64-bit MinGW versions of everything (per the instructions below) then go to the Windows Start menu and select "MSYS2 MinGW 64-bit" before you, say, try to run CMake, otherwise you will get confusing errors.
+
 # Qt
 
 Try `pacman -S --needed mingw-w64-x86_64-qt5`
@@ -33,7 +41,7 @@ pacman -S --needed base-devel mingw-w64-x86_64-toolchain gcc
 [CMake](https://cmake.org/) is the build system used by Brewken (and Brewtarget).
 Use the following command to install from Mintty:
 ```
-pacman -S --needed cmake
+pacman -S --needed mingw-w64-x86_64-cmake cmake
 ```
 # Git
 No prizes for guessing why you need this.  Use the following command to install from Mintty:
