@@ -12,8 +12,8 @@ This is the short version of the instructions on the [MSYS2 home page](https://w
 * Close the Mintty terminal and open a new one by selecting "MSYS2 MSYS" from the Windows Start menu
 * In the new Mintty, enter the command `pacman -Su` and, if prompted, enter `Y` to the question about installing.  (Do not worry if it says there is nothing to do.  Just proceed with the steps below.)
 
-## General notes on pacman
-Packages come in different architectures, which are reflected in the names - eg "x86_64" is 64-bit and "i686" is 32-bit.  The instructions below assume you are installing 64-bit **but** if you want to build Windows packages you might be better off installing 32-bit as there is currently some limitation on the NSIS installer that means it does not support 64-bit packages.
+## General notes on installing packages
+Packages come in different architectures, which are reflected in the names - eg "x86_64" is 64-bit and "i686" is 32-bit.  The instructions below assume you are installing 64-bit. **However,** if you want to build Windows packages you might be better off installing 32-bit as there is currently some limitation on the NSIS installer that means it does not support 64-bit packages.
 
 Pacman has lots of options.  The `--needed` flag we use below just stops packages being reinstalled if they're already installed.  Also, if you want to, you can combine all the commands below in the obvious way to install everything in one go.
 
