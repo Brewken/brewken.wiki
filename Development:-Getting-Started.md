@@ -51,6 +51,7 @@ Now get things set up on your local machine:
     $ ./configure
 
 Note that the last command (`./configure`) creates the build subdirectory and does a bunch of initialisation in it so that, once you're in that build directory, you can build/install/test/etc with `make`.  **On Windows** the ./configure script still needs some work.  So, instead, enter the following commands from the MinGW Mintty shell:
+
     $ mkdir build
     $ cd build
     $ cmake .. -DCMAKE_RC_COMPILER:FILEPATH=windres.exe -G "MinGW Makefiles"
