@@ -19,11 +19,11 @@ This is the short version of the instructions on the [MSYS2 home page](https://w
 
 In case you're wondering, the --needed flag below just stops packages being reinstalled if they're already installed.  Also, if you want to, you can combine all the commands below in the obvious way to install everything in one go.
 
-# MinGW
+# MinGW & GCC
 [MinGW](http://mingw-w64.org/) provides a way to use the GCC compiler and related tools on Windows.
 Use the following command to install from Mintty:
 ```
-pacman -S --needed base-devel mingw-w64-x86_64-toolchain
+pacman -S --needed base-devel mingw-w64-x86_64-toolchain gcc
 ```
 
 # CMake
