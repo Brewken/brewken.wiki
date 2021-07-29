@@ -1,15 +1,8 @@
 # Introduction
 There are potentially several options for how you build on Windows.  The instructions here are intended to keep things simple for a Linux developer who is supporting Windows as a secondary build platform.  If Windows is your primary build platform, and you already have compilers and other tools installed, you will probably want to get things working a slightly different way (eg using MSVC rather than gcc).  
 
-# Qt
-First, you'll need to install some core parts of the Qt framework.  The easiest thing is to download an [online installer](https://www.qt.io/download-qt-installer), which requires you to create/have a (free) Qt Account.  (Alternatively, if you really want, you can download the [source code](https://www.qt.io/offline-installers) and build it from scratch, but instructions for how to do this are outside the scope of this wiki!)
-
-Qt comes with all sorts of options and add-ons, but fortunately you have a fair amount of control over how much is actually downloaded and installed.  When you get to the "Installation Folder" step of the installer, we recommend you install the most recent LTS version of Qt.  Within this you can choose all sorts of sub-options, most of which you don't need.  If you follow the remaining instructions on this page, and if you are not primarily building on Windows, you just need the MinGW subcomponents of Qt (32-bit and 64-bit).  You _don't_ need any of the things under "Developer and Designer Tools", not even MinGW itself.  This is because there are other, better, ways described below to install what you need (because what Qt offers in its installer is not sufficient).
-
-TBD: OR try `pacman -S --needed mingw-w64-x86_64-qt5`
-
 # MSYS2
-In the interests of simplicity, we suggest you next download and install [MSYS2](https://www.msys2.org/).  In and of itself, it isn't needed for building Brewken, but it makes installing and updating all the rest of the required tools a lot easier, including by virtue of providing a package manager (Pacman) and a repository of over 2000 pre-built packages.
+In the interests of simplicity, we suggest you next download and install [MSYS2](https://www.msys2.org/).  In and of itself, it isn't needed for building Brewken, but it makes installing and updating all the rest of the required tools a lot easier, including by virtue of providing a package manager (Pacman) and a repository of over 2000 pre-built packages.  It's what's used to do the GitHub server-side automated builds for Windows.  The downside is that you can't mix-and-match with things installed outside the MSYS2 environment.
 
 Download and install the latest MSYS2 installer.  At the end, when you run it, you will be in the [Mintty](https://mintty.github.io/) command line terminal.  You rest of this guide tell you how to execute commands in this terminal to install the remaining tools you need.
 
@@ -19,7 +12,15 @@ This is the short version of the instructions on the [MSYS2 home page](https://w
 * Close the Mintty terminal and open a new one by selecting "MSYS2 MSYS" from the Windows Start menu
 * In the new Mintty, enter the command `pacman -Su` and, if prompted, enter `Y` to the question about installing.  (Do not worry if it says there is nothing to do.  Just proceed with the steps below.)
 
-In case you're wondering, the --needed flag below just stops packages being reinstalled if they're already installed.  Also, if you want to, you can combine all the commands below in the obvious way to install everything in one go.
+## General notes on pacman
+Packages come in different architectures, which are reflected in the names - eg "x86_64" is 64-bit and "i686" is 32-bit.  The instructions below assume you are installing 64-bit **but** if you want to build Windows packages you might be better off installing 32-bit as there is currently some limitation on the NSIS installer that means it does not support 64-bit packages.
+
+Pacman has lots of options.  The `--needed` flag we use below just stops packages being reinstalled if they're already installed.  Also, if you want to, you can combine all the commands below in the obvious way to install everything in one go.
+
+# Qt
+
+Try `pacman -S --needed mingw-w64-x86_64-qt5`
+
 
 # MinGW & GCC
 [MinGW](http://mingw-w64.org/) provides a way to use the GCC compiler and related tools on Windows.
