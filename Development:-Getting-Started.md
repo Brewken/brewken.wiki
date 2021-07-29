@@ -1,4 +1,4 @@
-These notes are written on the assumption that you're developing on Linux.  Developing on Windows or Mac should be pretty similar, but a few of the details might differ slightly.
+These notes are written on the assumption that you're developing on Linux.  Developing on Windows or Mac should be pretty similar, but a few of the details might differ slightly.  See [Building on Windows -- Prerequisites](https://github.com/Brewken/brewken/wiki/Building-on-Windows---Prerequisites) for one way to get set up on Windows.
 
 ## Prerequisites
 To build brewken, you will first need to install [cmake](http://www.cmake.org), git, Xerces-C++, Xalan-C++, Doxygen and the Qt development libraries.  On Debian systems like Ubuntu, this is a question of installing the following packages (with sudo apt install or similar):
@@ -50,6 +50,10 @@ Now get things set up on your local machine:
     $ git fetch upstream
     $ ./configure
 
+Note that the last command (`./configure`) creates the build subdirectory and does a bunch of initialisation in it so that, once you're in that build directory, you can build/install/test/etc with `make`.  **On Windows** the ./configure script still needs some work.  So, instead, enter the following commands from the MinGW Mintty shell:
+    $ mkdir build
+    $ cd build
+    $ cmake .. -DCMAKE_RC_COMPILER:FILEPATH=windres.exe -G "MinGW Makefiles"
 
 ## Working on the code
 Brewken aims to follow the standard [git branching model](http://nvie.com/posts/a-successful-git-branching-model/). To fix a but or add a feature to brewken, you'll [create a fork](https://help.github.com/articles/fork-a-repo/) of its repository into your own private repository. Then, create exactly one branch per feature you want to add. It will be merged back to the brewken repository using [pull requests](https://help.github.com/articles/creating-a-pull-request/).
