@@ -11,6 +11,11 @@ Build is largely controlled by two files:
 You can find out what other things you can build by running
     `$ make help`
 
+## Automated Tests
+There are a few automated tests you can run with
+    `$ make test`
+See [Automated Tests](https://github.com/Brewken/brewken/wiki/Automated-Tests) for more details.
+
 ## Doxygen
 You can build the source code documentation using [Doxygen](https://www.doxygen.nl/index.html) with the following command:
     $ make source_doc
