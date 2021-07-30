@@ -53,10 +53,10 @@ We use these for processing XML, as the built-in XML support in Qt is a bit mini
 ```
 pacman -S --needed mingw-w64-x86_64-xerces-c mingw-w64-x86_64-xalan-c
 ```
-# Boost
-Currently used for logging stack traces, and planned to be used for supporting BeerJSON.  Use the following command to install from Mintty:
+# Boost & dependencies
+Currently used for logging stack traces, and planned to be used for supporting BeerJSON.  For stack traces on Windows, we also need libbacktrace.  Use the following command to install from Mintty:
 ```
-pacman -S --needed mingw-w64-x86_64-boost
+pacman -S --needed mingw-w64-x86_64-boost mingw-w64-x86_64-libbacktrace
 ```
 # Doxygen
 Used for generating code documentation from source code comments.  Use the following command to install from Mintty:
