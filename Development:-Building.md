@@ -1,10 +1,19 @@
 ## Basics of compiling and running the code
+CMake generates a Makefile (created in the `build` directory by the `configure` script), so you normally use make to invoke the build:
+
     $ cd build
     $ make
     ...
     $ sudo make install
 
-Build is largely controlled by two files:
+However, on **Windows,** we still have some glitches to iron out, so you need to call CMake directly:
+
+    $ cd build
+    $ cmake --build .
+    ...
+    $ cmake --build . --target install
+
+In all cases, the build is largely controlled by two files:
 * [brewken/CMakeLists.txt](https://github.com/Brewken/brewken/blob/develop/CMakeLists.txt)
 * [brewken/src/CMakeLists.txt](https://github.com/Brewken/brewken/blob/develop/src/CMakeLists.txt)
 
