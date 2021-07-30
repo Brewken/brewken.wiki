@@ -21,8 +21,7 @@ You can find out what other things you can build by running
     `$ make help`
 
 ## Automated Tests
-There are a few automated tests you can run with
-    `$ make test`
+There are a few automated tests you can run with `$ make test` (or `cmake --build . --target test` on Windows).
 See [Automated Tests](https://github.com/Brewken/brewken/wiki/Automated-Tests) for more details.
 
 ## Doxygen
