@@ -9,7 +9,7 @@ To build brewken, you will first need to install [cmake](http://www.cmake.org), 
 * libxerces-c-doc
 * libxalan-c-dev
 * libxalan-c-doc
-* libboost-all-dev
+* ~libboost-all-dev~ (see below as we need a newer version of Boost than is currently packaged for LTS versions of Ubuntu) 
 * doxygen
 * qt5-default
 * qtbase5-dev
@@ -22,6 +22,14 @@ To build brewken, you will first need to install [cmake](http://www.cmake.org), 
 * libqt5svg5
 * libqt5svg5-dev
 * libqt5multimedia5-plugins
+
+We need a recent version of Boost to use Boost.JSON, which was introduced in Boost 1.75.  To install the latest version of Boost, follow the instructions at [boost.org](https://www.boost.org/more/getting_started/index.html).  Eg, for Boost 1.77, this means:
+
+    $ cd ~
+    $ mkdir boost
+    $ cd boost
+    $ wget https://boostorg.jfrog.io/artifactory/main/release/1.77.0/source/boost_1_77_0.tar.bz2
+    $ tar --bzip2 -xf boost_1_77_0.tar.bz2
 
 You will also need a compiler for which cmake can generate project files or makefiles, such as g++ or clang++.
 
