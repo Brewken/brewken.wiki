@@ -23,9 +23,9 @@ To build Brewken, you will need a mainstream C++ compiler (in particular for whi
 * libqt5svg5-dev
 * libqt5multimedia5-plugins
 
-We need a recent version of Boost to use Boost.JSON, which was introduced in Boost 1.75.  For **Windows** and **Mac** this is fine if you are installing from [MSYS2](https://packages.msys2.org/package/mingw-w64-x86_64-boost) or [Homebrew](https://formulae.brew.sh/formula/boost) respectively.  Unfortunately, as of late-2021, many **Linux** distros provide only older versions of Boost (eg, Ubuntu 20.04.3 LTS offers Boost 1.71, as can be seen by running `dpkg -s libboost-dev | grep 'Version'`).  If you have an old version of Boost installed via your distro, you probably want to uninstall it before installing a newer version of Boost from source (eg, on Ubuntu, this means `sudo apt remove libboost-all-dev`).
+We need a recent version of Boost, ie Boost 1.75 or newer, to use Boost.JSON.  For **Windows** and **Mac** this is fine if you are installing from [MSYS2](https://packages.msys2.org/package/mingw-w64-x86_64-boost) or [Homebrew](https://formulae.brew.sh/formula/boost) respectively.  Unfortunately, as of late-2021, many **Linux** distros provide only older versions of Boost (eg, Ubuntu 20.04.3 LTS offers Boost 1.71, as can be seen by running `dpkg -s libboost-dev | grep 'Version'`).
 
-To install the latest version of Boost, follow the instructions at [boost.org](https://www.boost.org/more/getting_started/index.html).  Eg, for Boost 1.77 on Linux, this means the following (assuming you want headers in /usr/include and libraries in /usr/lib):
+To install the latest version of Boost from source, first uninstall any old version installed via your distro (eg, on Ubuntu, this means `sudo apt remove libboost-all-dev`), then follow the instructions at [boost.org](https://www.boost.org/more/getting_started/index.html).  Eg, for Boost 1.77 on Linux, this means the following (assuming you want headers in /usr/include and libraries in /usr/lib):
 
     $ cd ~
     $ mkdir boost-tmp
