@@ -28,13 +28,15 @@ We need a recent version of Boost to use Boost.JSON, which was introduced in Boo
 To install the latest version of Boost, follow the instructions at [boost.org](https://www.boost.org/more/getting_started/index.html).  Eg, for Boost 1.77 on Linux, this means the following (assuming you want headers in /usr/include and libraries in /usr/lib):
 
     $ cd ~
-    $ mkdir boost
-    $ cd boost
+    $ mkdir boost-tmp
+    $ cd boost-tmp
     $ wget https://boostorg.jfrog.io/artifactory/main/release/1.77.0/source/boost_1_77_0.tar.bz2
     $ tar --bzip2 -xf boost_1_77_0.tar.bz2
     $ cd boost_1_77_0
     $ ./bootstrap.sh --prefix=/usr
     $ sudo ./b2 install
+    $ cd ../..
+    $ rm -rf boost-tmp
 
 ## Getting set up on GitHub and Git
 A small aside: you may already know that Git automatically adds your name and email address to commits.  If it's been a while since you set Git up on your machine, you can check it's using the right version of your name and the right email address via:
