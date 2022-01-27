@@ -97,6 +97,10 @@ To see which files you have changed in the branch you are working on:
 
     $ git diff --name-only upstream/develop
 
+But if you have also added new files, the following command is a better check that you remembered to do `git add` on them:
+
+    $ git status
+
 To see how much changed in each file in the branch you are working on:
 
     $ git diff -w --stat upstream/develop
