@@ -1,9 +1,9 @@
 These notes are written on the assumption that you're developing on Linux.  Developing on Windows or Mac should be pretty similar, but a few of the details might differ slightly.  See [Building on Windows -- Prerequisites](https://github.com/Brewken/brewken/wiki/Building-on-Windows---Prerequisites) for one way to get set up on Windows.
 
 ## Prerequisites
-To build Brewken, you will need a mainstream C++ compiler (in particular for which cmake can generate project files or makefiles) such as g++ or clang++. You will also need [cmake](http://www.cmake.org), git, Boost, Xerces-C++, Xalan-C++, Doxygen and the Qt development libraries.  On Debian systems like Ubuntu, this is a question of installing the following packages (with sudo apt install or similar):
+To build Brewken, you will need a mainstream C++ compiler (in particular for which cmake can generate project files or makefiles) such as g++ or clang++. You will also need [cmake](http://www.cmake.org), git, Boost, Xerces-C++, Xalan-C++, Doxygen and the Qt development libraries (version 5.9.5 or newer).  On Debian systems like Ubuntu, this is a question of installing the following packages (with sudo apt install or similar):
 
-* cmake (>= 2.8.11)
+* cmake (>= 3.16)
 * git
 * libxerces-c-dev
 * libxerces-c-doc
