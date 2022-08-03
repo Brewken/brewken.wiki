@@ -11,12 +11,12 @@ To build Brewken, you will need a mainstream C++ compiler (in particular for whi
 * libxalan-c-doc
 * ~libboost-all-dev~ (see below as we need a newer version of Boost than is currently packaged for LTS versions of Ubuntu) 
 * doxygen
-* qt5-default
+* ~qt5-default~ No longer needed
 * qtbase5-dev
 * qttools5-dev
 * qttools5-dev-tools
 * qtmultimedia5-dev
-* libqt5webkit5-dev
+* ~libqt5webkit5-dev~ No longer needed
 * libqt5sql5-sqlite
 * libqt5sql5-psql
 * libqt5svg5
