@@ -11,17 +11,20 @@ To build Brewken, you will need a mainstream C++ compiler (in particular for whi
 * libxalan-c-doc
 * ~libboost-all-dev~ (see below as we need a newer version of Boost than is currently packaged for LTS versions of Ubuntu) 
 * doxygen
-* ~qt5-default~ No longer needed
+* ~qt5-default~ _No longer needed_
 * qtbase5-dev
 * qttools5-dev
 * qttools5-dev-tools
 * qtmultimedia5-dev
-* ~libqt5webkit5-dev~ No longer needed
+* ~libqt5webkit5-dev~ _No longer needed_
 * libqt5sql5-sqlite
 * libqt5sql5-psql
 * libqt5svg5
 * libqt5svg5-dev
 * libqt5multimedia5-plugins
+
+If you want to build the install packages (rather than just install locally with `make install`), you'll also need:
+* debhelper to install on Debian/Ubuntu
 
 We need a recent version of Boost, ie Boost 1.75 or newer, to use Boost.JSON.  For **Windows** and **Mac** this is fine if you are installing from [MSYS2](https://packages.msys2.org/package/mingw-w64-x86_64-boost) or [Homebrew](https://formulae.brew.sh/formula/boost) respectively.  Unfortunately, as of late-2021, many **Linux** distros provide only older versions of Boost (eg, Ubuntu 20.04.3 LTS offers Boost 1.71, as can be seen by running `dpkg -s libboost-dev | grep 'Version'`).
 
