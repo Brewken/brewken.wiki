@@ -23,6 +23,7 @@ To build Brewken, you will need a mainstream C++ compiler (in particular for whi
 If you want to build the install packages (rather than just install locally with `make install`), you'll also need:
 * debhelper to build dpkg for Debian/Ubuntu
 * rpm to build RPMs
+* rpmlint to validate RPMs
 
 (The following are no longer needed, though you may see reference to them in old comments: ~qt5-default~, ~libqt5webkit5-dev~)
 
