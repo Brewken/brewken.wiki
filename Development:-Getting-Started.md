@@ -72,7 +72,7 @@ Note that the last command (`./configure`) creates the build subdirectory and do
 
     $ mkdir build
     $ cd build
-    $ cmake .. -DCMAKE_RC_COMPILER:FILEPATH=windres.exe -G "MinGW Makefiles"
+    $ cmake .. -DCMAKE_RC_COMPILER:FILEPATH=windres.exe -G "MSYS Makefiles"
 
 ## Working on the code
 Brewken aims to follow the standard [git branching model](http://nvie.com/posts/a-successful-git-branching-model/). To fix a but or add a feature to brewken, you'll [create a fork](https://help.github.com/articles/fork-a-repo/) of its repository into your own private repository. Then, create exactly one branch per feature you want to add. It will be merged back to the brewken repository using [pull requests](https://help.github.com/articles/creating-a-pull-request/).
