@@ -65,8 +65,7 @@ Now get things set up on your local machine:
     $ cd ..
     $ git remote add upstream http://github.com/Brewken/brewken.git
     $ git fetch upstream
-    $ git submodule init 
-    $ git submodule update
+    $ git submodule update --init --recursive
     $ ./configure
 
 Note that the last command (`./configure`) creates the build subdirectory and does a bunch of initialisation in it so that, once you're in that build directory, you can build/install/test/etc with `make`.  **On Windows** the ./configure script still needs some work.  So, instead, enter the following commands from the MinGW Mintty shell:
