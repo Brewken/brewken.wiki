@@ -63,3 +63,8 @@ Used for generating code documentation from source code comments.  Use the follo
 ```
 pacman -S --needed doxygen
 ```
+# NSIS (Nullsoft Scriptable Install System)
+Used for creating installable packages:
+```
+pacman -S --needed mingw-w64-x86_64-nsis
+```
