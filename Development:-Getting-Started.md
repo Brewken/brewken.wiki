@@ -148,10 +148,16 @@ Once you have resolved the conflicts in a file (by searching for `<<<<` or `>>>>
 
 Then, once all conficts resolved:
 
-    $ git commit -a -m 'Resolve conflicts from upstream/develop merge'
+    $ git commit -am 'Resolve conflicts from upstream/develop merge'
 
 Finally, when you’re ready to submit (obviously change myAmazingFeature to your actual branch name, and remember to have your GitHub credentials handy):
 
     $ git push origin myAmazingFeature
+
+This will also give you a browser link to create a pull request.  If you then need to make further changes, you can repeat the last two steps and your edits should automatically show up in your pull request.
+
+Once your pull request is accepted and merged you can delete your local branch:
+
+    $ git branch -D myAmazingFeature
 
 Next: [Development: Building](https://github.com/Brewken/brewken/wiki/Development:-Building)
