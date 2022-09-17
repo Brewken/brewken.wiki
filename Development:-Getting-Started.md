@@ -1,33 +1,43 @@
 These notes are written on the assumption that you're developing on Linux.  Developing on Windows or Mac should be pretty similar, but a few of the details might differ slightly.  See [Building on Windows -- Prerequisites](https://github.com/Brewken/brewken/wiki/Building-on-Windows---Prerequisites) for one way to get set up on Windows.
 
 ## Prerequisites
-To build Brewken, you will need a mainstream C++ compiler (in particular for which cmake can generate project files or makefiles) such as g++ or clang++. You will also need [cmake](http://www.cmake.org), git, Boost, Xerces-C++, Xalan-C++, Doxygen and the Qt development libraries (version 5.9.5 or newer).  On Debian systems like Ubuntu, this is, with the exception of Boost (for which see below), largely a question of installing the following packages (with sudo apt install or similar):
+To build Brewken, you will need a mainstream C++ compiler (in particular for which cmake can generate project files or makefiles) such as g++ or clang++. You will also need the following (see below on how to install):
+* [CMake](https://cmake.org/) version 3.16 or newer
+* [Git](https://git-scm.com/)
+* [Boost](https://www.boost.org/) version 1.75 or newer
+* [Xerces-C++](https://xerces.apache.org/xerces-c/)
+* [Xalan-C++](https://xml.apache.org/xalan-c/)
+* [Doxygen](https://www.doxygen.nl/) to build the HTML documentation from special comments in the source code
+* [Qt](https://www.qt.io/develop) development libraries (version 5.9.5 or newer).
 
-* cmake (>= 3.16)
-* git
-* libxerces-c-dev
-* libxerces-c-doc
-* libxalan-c-dev
-* libxalan-c-doc
-* doxygen
-* qtbase5-dev
-* qttools5-dev
-* qttools5-dev-tools
-* qtmultimedia5-dev
-* libqt5sql5-sqlite
-* libqt5sql5-psql
-* libqt5svg5
-* libqt5svg5-dev
-* libqt5multimedia5-plugins
+On Debian systems like Ubuntu, you can install all the above (except Boost -- see below) by installing the following packages (with `sudo apt install` or similar):
+
+* `cmake`
+* `doxygen`
+* `git`
+* `libqt5multimedia5-plugins`
+* `libqt5sql5-psql`
+* `libqt5sql5-sqlite`
+* `libqt5svg5`
+* `libqt5svg5-dev`
+* `libxalan-c-dev`
+* `libxalan-c-doc`
+* `libxerces-c-dev`
+* `libxerces-c-doc`
+* `qtbase5-dev`
+* `qtmultimedia5-dev`
+* `qttools5-dev`
+* `qttools5-dev-tools`
 
 If you want to build the install packages (rather than just install locally with `make install`), you'll also need:
-* debhelper to build dpkg for Debian/Ubuntu
-* rpm to build RPMs
-* rpmlint to validate RPMs
+* `debhelper` to build .deb packages for Debian/Ubuntu
+* `lintian` to validate .deb packages
+* `rpm` to build RPMs
+* `rpmlint` to validate RPMs
 
 (The following are no longer needed, though you may see reference to them in old comments: ~qt5-default~, ~libqt5webkit5-dev~)
 
-We need a recent version of Boost, ie Boost 1.75 or newer, to use Boost.JSON.  For **Windows** and **Mac** this is fine if you are installing from [MSYS2](https://packages.msys2.org/package/mingw-w64-x86_64-boost) or [Homebrew](https://formulae.brew.sh/formula/boost) respectively.  Unfortunately, as of late-2021, many **Linux** distros provide only older versions of Boost (eg, Ubuntu 20.04.3 LTS offers Boost 1.71, as can be seen by running `dpkg -s libboost-dev | grep 'Version'`).
+We need a recent version of **Boost**, ie Boost 1.75 or newer, to use Boost.JSON.  For **Windows** and **Mac** this is fine if you are installing from [MSYS2](https://packages.msys2.org/package/mingw-w64-x86_64-boost) or [Homebrew](https://formulae.brew.sh/formula/boost) respectively.  Unfortunately, as of late-2021, many **Linux** distros provide only older versions of Boost (eg, Ubuntu 20.04.3 LTS offers Boost 1.71, as can be seen by running `dpkg -s libboost-dev | grep 'Version'`).
 
 To install the latest version of Boost from source, first uninstall any old version installed via your distro (eg, on Ubuntu, this means `sudo apt remove libboost-all-dev`), then follow the instructions at [boost.org](https://www.boost.org/more/getting_started/index.html).  Eg, for Boost 1.77 on Linux, this means the following (assuming you want headers in /usr/include and libraries in /usr/lib):
 
