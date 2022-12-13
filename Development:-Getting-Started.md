@@ -37,20 +37,20 @@ If you want to build the install packages (rather than just install locally with
 
 (The following are no longer needed, though you may see reference to them in old comments: ~qt5-default~, ~libqt5webkit5-dev~)
 
-We need a recent version of **Boost**, ie Boost 1.75 or newer, to use Boost.JSON.  For **Windows** and **Mac** this is fine if you are installing from [MSYS2](https://packages.msys2.org/package/mingw-w64-x86_64-boost) or [Homebrew](https://formulae.brew.sh/formula/boost) respectively.  Unfortunately, as of late-2021, many **Linux** distros provide only older versions of Boost (eg, Ubuntu 20.04.3 LTS offers Boost 1.71, as can be seen by running `dpkg -s libboost-dev | grep 'Version'`).
+We need a recent version of **Boost**, ie Boost 1.79 or newer, to use Boost.JSON.  For **Windows** and **Mac** this is fine if you are installing from [MSYS2](https://packages.msys2.org/package/mingw-w64-x86_64-boost) or [Homebrew](https://formulae.brew.sh/formula/boost) respectively.  Unfortunately, as of late-2022, many **Linux** distros provide only older versions of Boost (eg, Ubuntu 20.04.3 LTS offers Boost 1.71, as can be seen by running `dpkg -s libboost-dev | grep 'Version'`).
 
-To install the latest version of Boost from source, first uninstall any old version installed via your distro (eg, on Ubuntu, this means `sudo apt remove libboost-all-dev`), then follow the instructions at [boost.org](https://www.boost.org/more/getting_started/index.html).  Eg, for Boost 1.77 on Linux, this means the following (assuming you want headers in /usr/include and libraries in /usr/lib):
+To manually install the latest version of Boost from source, first uninstall any old version installed via your distro (eg, on Ubuntu, this means `sudo apt remove libboost-all-dev`), then follow the instructions at [boost.org](https://www.boost.org/more/getting_started/index.html).  It's best to leave the default install location: headers in the `boost` subdirectory `/usr/local/include` and libraries in `/usr/local/lib`.   (It might initially seem a good idea to put things in the same place as the distro packages, ie running `./bootstrap.sh --prefix=/usr` to put headers in /usr/include and libraries in /usr/lib.  However, this will mean that Meson cannot find the manually-installed Boost, even though it can find distro-installed Boost in this location.) Eg, for Boost 1.80 on Linux, this means the following:
 
     $ cd ~
-    $ mkdir boost-tmp
-    $ cd boost-tmp
-    $ wget https://boostorg.jfrog.io/artifactory/main/release/1.77.0/source/boost_1_77_0.tar.bz2
-    $ tar --bzip2 -xf boost_1_77_0.tar.bz2
-    $ cd boost_1_77_0
-    $ ./bootstrap.sh --prefix=/usr
+    $ mkdir ~/boost-tmp
+    $ cd ~/boost-tmp
+    $ wget https://boostorg.jfrog.io/artifactory/main/release/1.80.0/source/boost_1_80_0.tar.bz2
+    $ tar --bzip2 -xf boost_1_80_0.tar.bz2
+    $ cd boost_1_80_0
+    $ ./bootstrap.sh
     $ sudo ./b2 install
-    $ cd ../..
-    $ rm -rf boost-tmp
+    $ cd ~
+    $ sudo rm -rf ~/boost-tmp
 
 ## Getting set up on GitHub and Git
 A small aside: you may already know that Git automatically adds your name and email address to commits.  If it's been a while since you set Git up on your machine, you can check it's using the right version of your name and the right email address via:
