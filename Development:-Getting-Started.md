@@ -1,10 +1,22 @@
 These notes are written on the assumption that you're developing on Linux.  Developing on Windows or Mac should be pretty similar, but a few of the details might differ slightly.  See [Building on Windows -- Prerequisites](https://github.com/Brewken/brewken/wiki/Building-on-Windows---Prerequisites) for one way to get set up on Windows.
 
 ## Prerequisites
-To build Brewken, you will need a mainstream C++ compiler (in particular for which cmake can generate project files or makefiles) such as g++ or clang++. You will also need the following (see below on how to install):
+To build Brewken, you will initially need:
+* a mainstream C++ compiler (in particular for which cmake can generate project files or makefiles) such as g++ or clang++
+* Python version 3.10 or newer (for some of the build and packaging scripts).
+
+### Automatically installing other dependencies
+Once you have your C++ compiler and Python, you can install other dependencies automatically with a script:
+```
+./bt setup all
+```
+On Linux, the script will ask for your password in order to execute `sudo apt install`.
+
+### Manually installing other dependencies
+If you prefer, then, instead of running `./bt setup all`, you can install the dependencies manually.  You'll need:
 * [CMake](https://cmake.org/) version 3.16 or newer
 * [Git](https://git-scm.com/)
-* [Boost](https://www.boost.org/) version 1.75 or newer
+* [Boost](https://www.boost.org/) version 1.79 or newer
 * [Xerces-C++](https://xerces.apache.org/xerces-c/)
 * [Xalan-C++](https://xml.apache.org/xalan-c/)
 * [Doxygen](https://www.doxygen.nl/) to build the HTML documentation from special comments in the source code
