@@ -4,6 +4,11 @@ These notes are written on the assumption that you're developing on Linux.  Deve
 To build Brewken, you will initially need:
 * a mainstream C++ compiler (in particular for which cmake can generate project files or makefiles) such as g++ or clang++
 * Python version 3.10 or newer (for some of the build and packaging scripts).
+* Pip (also for some of the build and packaging scripts)
+* On Windows you also need:
+  * MSYS2 (see https://www.msys2.org/)
+* On Mac, you also need:
+  * Homebrew (see https://brew.sh/)
 
 ### Automatically installing other dependencies
 Once you have your C++ compiler and Python, you can install other dependencies automatically with a script:
@@ -20,7 +25,7 @@ If you prefer, then, instead of running `./bt setup all`, you can install the de
 * [Xerces-C++](https://xerces.apache.org/xerces-c/)
 * [Xalan-C++](https://xml.apache.org/xalan-c/)
 * [Doxygen](https://www.doxygen.nl/) to build the HTML documentation from special comments in the source code
-* [Qt](https://www.qt.io/develop) development libraries (version 5.9.5 or newer).
+* [Qt](https://www.qt.io/develop) development libraries (version 5.9.5 or newer).  However, note that we have not _yet_ made all the code changes required to use Qt 6, so we recommend sticking with Qt 5 for now. 
 
 On Debian systems like Ubuntu, you can install all the above (except Boost -- see below) by installing the following packages (with `sudo apt install` or similar):
 
