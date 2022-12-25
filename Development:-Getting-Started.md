@@ -11,7 +11,7 @@ To build Brewken, you will initially need:
   * Homebrew (see https://brew.sh/)
 
 ### Automatically installing other dependencies
-Once you have your C++ compiler and Python, you can install other dependencies automatically with a script:
+Once you have your C++ compiler, Python and Pip, you can install other dependencies automatically with a script:
 ```
 ./bt setup all
 ```
