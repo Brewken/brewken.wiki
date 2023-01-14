@@ -23,7 +23,28 @@ pacman -Rns foobar
 ```
 
 ## Important - read this before continuing
-If you look carefully in the Windows Start menu, you will see MSYS2 actually ships with several different versions of Mintty.  Once you've installed all the packages below, they won't just work "out of the box" in the same terminal that you've been using to do the installs.  Instead, you need to run the version of Mintty appropriate to the toolchain you want to use.  So, if you've installed 64-bit MinGW versions of everything (per the instructions below) then go to the Windows Start menu and select "MSYS2 MinGW 64-bit" before you, say, try to run CMake, otherwise you will get confusing errors.
+**If you look carefully in the Windows Start menu, you will see MSYS2 actually ships with several different versions of Mintty.  Once you've installed all the packages below, they won't just work "out of the box" in the same terminal that you've been using to do the installs.  Instead, you need to run the version of Mintty appropriate to the toolchain you want to use.  So, if you've installed 64-bit MinGW versions of everything (per the instructions below) then go to the Windows Start menu and select "MSYS2 MinGW 64-bit" before you, say, try to run CMake, otherwise you will get confusing errors.**
+
+## Automatic Installation
+The quickest way to get everything else set-up is to install Python, Pip and Git, and run the `bt` setup script to install everything else.
+
+Run the following commands from Mintty:
+```
+   # pacman -S --needed mingw-w64-x86_64-python
+   ...
+   # pacman -S --needed mingw-w64-x86_64-python-pip
+   ...
+   # pacman -S --needed git
+   ...
+```
+
+Then, once you have checked out the code from Git, run the following command from Mintty inside the `brewken` directory:
+```
+   # ./bt setup all
+```
+
+## Manual Installation
+An alternative to having the `bt` script set everything up is to install all the dependencies manually.
 
 # Qt
 
