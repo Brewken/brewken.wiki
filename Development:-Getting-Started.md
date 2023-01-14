@@ -5,13 +5,14 @@ To build Brewken, you will initially need:
 * a mainstream C++ compiler (in particular for which cmake can generate project files or makefiles) such as g++ or clang++
 * Python version 3.10 or newer (for some of the build and packaging scripts).
 * Pip (also for some of the build and packaging scripts)
+* Git
 * On Windows you also need:
   * MSYS2 (see https://www.msys2.org/)
 * On Mac, you also need:
   * Homebrew (see https://brew.sh/)
 
 ### Automatically installing other dependencies
-Once you have your C++ compiler, Python and Pip, you can install other dependencies automatically with a script:
+Once you have your C++ compiler, Python, Pip and Git, you can install other dependencies automatically with a script.  Of course, first you need to get the script and the rest of the Brewken source code.  Look ahead to the section **Getting set up on GitHub and Git** to get the code.  Then, inside the brewken directory, run the following:
 ```
 ./bt setup all
 ```
@@ -93,13 +94,28 @@ Now get things set up on your local machine:
     $ git remote add upstream http://github.com/Brewken/brewken.git
     $ git fetch upstream
     $ git submodule update --init --recursive
+
+There is now a fork in the road.  The old tried-and-tested build system uses CMake and a couple of helper shell scripts.  The new not-yet-100%-finished build system uses Meson and Python scripts.
+
+## Old Build System
+Run the following:
+
     $ ./configure
 
-Note that the last command (`./configure`) creates the build subdirectory and does a bunch of initialisation in it so that, once you're in that build directory, you can build/install/test/etc with `make`.  **On Windows** the ./configure script still needs some work.  So, instead, enter the following commands from the MinGW Mintty shell:
+Note that this command (`./configure`) creates the build subdirectory and does a bunch of initialisation in it so that, once you're in that build directory, you can build/install/test/etc with `make`.  **On Windows** the ./configure script still needs some work.  So, instead, enter the following commands from the MinGW Mintty shell:
 
     $ mkdir build
     $ cd build
     $ cmake .. -DCMAKE_RC_COMPILER:FILEPATH=windres.exe -G "MSYS Makefiles"
+
+## New Build System
+Run the following (skipping the first line if you did it already above) from the `brewken` directory:
+
+    $ ./bt setup all
+    $ cd mbuild
+    $ meson compile
+
+
 
 ## Working on the code
 Brewken aims to follow the standard [git branching model](http://nvie.com/posts/a-successful-git-branching-model/). To fix a but or add a feature to brewken, you'll [create a fork](https://help.github.com/articles/fork-a-repo/) of its repository into your own private repository. Then, create exactly one branch per feature you want to add. It will be merged back to the brewken repository using [pull requests](https://help.github.com/articles/creating-a-pull-request/).
