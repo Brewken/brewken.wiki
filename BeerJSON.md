@@ -1,0 +1,20 @@
+This is a temporary page to help me track progress on some of the turn-the-handle parts of BeerJSON.
+
+
+
+| Model Class   | Properties etc | DB new columns | DB mapping | BeerXML mapping | BeerJSON mapping | UI (Editor) |
+| ------------- | -------------- | -------------- | ---------- | --------------- | ---------------- | ----------- |
+| BrewNote      |
+| Equipment     |
+| Hop           |  Done          | Done           | Done       | Done            | Done             | Done        |
+| Fermentable   |  Done          |
+| Instruction   |
+| Inventory     |
+| Mash          |
+| MashStep      |
+| Misc          |
+| Recipe        |
+| Salt          |
+| Style         |
+| Water         |
+| Yeast         |
