@@ -7,7 +7,7 @@ This is a temporary page to help me track progress on some of the turn-the-handl
 | BrewNote      |
 | Equipment     |
 | Hop           |  Done          | Done           | Done       | Done            | Done             | Done        |
-| Fermentable   |  Done          | Done           | Done       | Done            |
+| Fermentable   |  Done          | Done           | Done       | Done            |                  | Done        |
 | Instruction   |
 | Inventory     |
 | Mash          |
