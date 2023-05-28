@@ -12,7 +12,7 @@ This is a temporary page to help me track progress on some of the turn-the-handl
 | Inventory     |
 | Mash          |
 | MashStep      |
-| Misc          |
+| Misc          |  Done          |
 | Recipe        |
 | Salt          |
 | Style         |
