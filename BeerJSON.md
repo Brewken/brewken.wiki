@@ -17,6 +17,6 @@ This is a temporary page to help me track progress on some of the turn-the-handl
 | Salt          |
 | Style         |
 | Water         |
-| Yeast         |
+| Yeast         |  Done          |
 
 * Still need to extend Hop::amount_kg so we can cope with volumes for extract etc
