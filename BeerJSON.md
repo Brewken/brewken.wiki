@@ -6,7 +6,7 @@ This is a temporary page to help me track progress on some of the turn-the-handl
 | ------------- | -------------- | -------------- | ---------- | --------------- | ---------------- | ----------- |
 | BrewNote      |
 | Equipment     |
-| Hop           |  Done          | Done           | Done       | Done            | Done             | Done        |
+| Hop           |  Done *        | Done           | Done       | Done            | Done             | Done        |
 | Fermentable   |  Done          | Done           | Done       | Done            | Done             | Done        |
 | Instruction   |
 | Inventory     |
@@ -18,3 +18,5 @@ This is a temporary page to help me track progress on some of the turn-the-handl
 | Style         |
 | Water         |
 | Yeast         |
+
+* Still need to extend Hop::amount_kg so we can cope with volumes for extract etc
