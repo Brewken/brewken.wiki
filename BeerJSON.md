@@ -17,7 +17,7 @@ This is a temporary page to help me track progress on some of the turn-the-handl
 | Salt          |
 | Style         |
 | Water         |
-| Yeast         |  Done          | Done           | Done       | Done            | Done             |
+| Yeast         |  Done          | Done           | Done       | Done            | Done             | Done        | Done              |
 
 ### Notes
 * "Optional Existing" means make existing required parameters optional when they are already optional in BeerXML
