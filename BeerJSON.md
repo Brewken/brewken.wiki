@@ -15,7 +15,7 @@ This is a temporary page to help me track progress on some of the turn-the-handl
 | Misc          |  Done          | Done           | Done       | Done            | Done             | Done        |
 | Recipe        |
 | Salt          |
-| Style         |                |                |            |                 |                  |             | Done              |
+| Style         |  Done          | Done           | Done       | Done            | Done             |             | Done              |
 | Water         |
 | Yeast         |  Done          | Done           | Done       | Done            | Done             | Done        | Done              |
 
