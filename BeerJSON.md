@@ -1,7 +1,13 @@
-This is a temporary page to help me track progress on some of the turn-the-handle parts of BeerJSON.
+This is a temporary page to help me track progress mostly on some of the turn-the-handle parts of BeerJSON.
+
+### Core
+- Finish `JsonRecord::toJson` so it can handle writing arrays
+- Extend `JsonXPath` so it can handle named array elements such as `equipment_items[form="Mash Tun"]`
+- Extend `JsonXPath` to do the calling to Boost.JSON so that we replace direct calls to `find_pointer`.  Possibly use new `set_at_pointer` function too.
+- Upgrade our copy of the BeerJSON schema to the 1.0.2 release at https://github.com/beerjson/beerjson/releases/tag/v1.0.2.  (Only small changes.)
 
 
-
+### Turn-the-handle
 | Model Class   | Properties etc | DB new columns | DB mapping | BeerXML mapping | BeerJSON mapping | UI (Editor) | Optional Existing |
 | ------------- | -------------- | -------------- | ---------- | --------------- | ---------------- | ----------- | ----------------- |
 | BrewNote      |
