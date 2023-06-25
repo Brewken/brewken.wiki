@@ -1,9 +1,9 @@
 This is a temporary page to help me track progress mostly on some of the turn-the-handle parts of BeerJSON.
 
 ### Core
-- Finish `JsonRecord::toJson` so it can handle writing arrays
-- Extend `JsonXPath` so it can handle named array elements such as `equipment_items[form="Mash Tun"]`
-- Extend `JsonXPath` to do the calling to Boost.JSON so that we replace direct calls to `find_pointer`.  Possibly use new `set_at_pointer` function too.
+- Finish `JsonRecord::toJson` so it can handle writing arrays -- will probably do this when we get to Recipe
+- ~~Extend `JsonXPath` so it can handle named array elements such as `equipment_items[form="Mash Tun"]`~~ DONE
+- ~~Extend `JsonXPath` to do the calling to Boost.JSON so that we replace direct calls to `find_pointer`.  Possibly use new `set_at_pointer` function too.~~ DONE
 - Upgrade our copy of the BeerJSON schema to the 1.0.2 release at https://github.com/beerjson/beerjson/releases/tag/v1.0.2.  (Only small changes.)
 
 
@@ -11,7 +11,7 @@ This is a temporary page to help me track progress mostly on some of the turn-th
 | Model Class   | Properties etc | DB new columns | DB mapping | BeerXML mapping | BeerJSON mapping | UI (Editor) | Optional Existing |
 | ------------- | -------------- | -------------- | ---------- | --------------- | ---------------- | ----------- | ----------------- |
 | BrewNote      |
-| Equipment     |
+| Equipment     |  Done          | Done           | Done       | Done            | Done             | Nearly!     | Done              |
 | Hop           |  Done †        | Done           | Done       | Done            | Done             | Done        |
 | Fermentable   |  Done          | Done           | Done       | Done            | Done             | Done        |
 | Instruction   |
