@@ -11,7 +11,7 @@ This is a temporary page to help me track progress mostly on some of the turn-th
 | Model Class   | Properties etc | DB new columns | DB mapping | BeerXML mapping | BeerJSON mapping | UI (Editor) | Optional Existing |
 | ------------- | -------------- | -------------- | ---------- | --------------- | ---------------- | ----------- | ----------------- |
 | BrewNote      |
-| Equipment     |  Done          | Done           | Done       | Done            | Done             | Nearly!     | Done              |
+| Equipment     |  Done          | Done           | Done       | Done            | Done             | Done        | Done              |
 | Hop           |  Done †        | Done           | Done       | Done            | Done             | Done        |
 | Fermentable   |  Done          | Done           | Done       | Done            | Done             | Done        |
 | Instruction   |
