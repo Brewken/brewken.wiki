@@ -17,7 +17,7 @@ This is a temporary page to help me track progress mostly on some of the turn-th
 | Instruction   |
 | Inventory     |
 | Mash          |
-| MashStep      |                | Done           | Done       | Done            | Done             |
+| MashStep      |  Done          | Done           | Done       | Done            | Done             | Done        | Done              |
 | Misc          |  Done          | Done           | Done       | Done            | Done             | Done        |
 | Recipe        |
 | Salt          |
