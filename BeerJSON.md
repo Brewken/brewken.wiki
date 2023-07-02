@@ -7,6 +7,7 @@ This is a temporary page to help me track progress mostly on some of the turn-th
 - Upgrade our copy of the BeerJSON schema to the 1.0.2 release at https://github.com/beerjson/beerjson/releases/tag/v1.0.2.  (Only small changes.)
 - Finish tidying up `XxxTableModel` classes (remove `BtTableModelData` and fix `WaterTableModel`)
 - Finish `JsonRecord::loadChildRecords` so it can load records generically
+- Create `MashTableModel` to replace `NamedMashEditor`, and merge `NamedMashEditor` with `MashEditor`.  Change code that uses `Mash::tunTemp_c` etc to look at `Equipment` if `Mash` fields not set.  Then retire `From Equipment` button.
 
 ### Turn-the-handle
 | Model Class   | Properties etc | DB new columns | DB mapping | BeerXML mapping | BeerJSON mapping | UI (Editor) | Optional Existing |
