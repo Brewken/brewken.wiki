@@ -34,4 +34,5 @@ This is a temporary page to help me track progress mostly on some of the turn-th
 * "Optional Existing" means make existing required parameters optional when they are already optional in BeerXML
 
 † Still need to extend Hop::amount_kg so we can cope with volumes for extract etc
+
 ‡ New classes for BeerJSON
