@@ -15,7 +15,7 @@ This is a temporary page to help me track progress mostly on some of the turn-th
 | ------------- | -------------- | -------------- | ---------- | --------------- | ---------------- | ----------- | ----------------- |
 | Boil ‡        |
 | BoilStep ‡    |
-| BrewNote      |
+| BrewNote ⹋    |
 | Equipment     |  Done          | Done           | Done       | Done            | Done             | Done        | Done              |
 | Hop           |  Done †        | Done           | Done       | Done            | Done             | Done        |
 | Fermentable   |  Done          | Done           | Done       | Done            | Done             | Done        |
@@ -36,3 +36,5 @@ This is a temporary page to help me track progress mostly on some of the turn-th
 † Still need to extend Hop::amount_kg so we can cope with volumes for extract etc
 
 ‡ New classes for BeerJSON
+
+⹋ Outside the scope of BeerJSON (I think)
