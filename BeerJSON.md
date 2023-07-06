@@ -11,24 +11,26 @@ This is a temporary page to help me track progress mostly on some of the turn-th
 - Default all `Mash` instances to having a name, even if it is just `Mash for recipeName`.
 
 ### Turn-the-handle
-| Model Class   | Properties etc | DB new columns | DB mapping | BeerXML mapping | BeerJSON mapping | UI (Editor) | Optional Existing |
-| ------------- | -------------- | -------------- | ---------- | --------------- | ---------------- | ----------- | ----------------- |
-| Boil ‡        |
-| BoilStep ‡    |
-| BrewNote ⹋    |
-| Equipment     |  Done          | Done           | Done       | Done            | Done             | Done        | Done              |
-| Hop           |  Done †        | Done           | Done       | Done            | Done             | Done        |
-| Fermentable   |  Done          | Done           | Done       | Done            | Done             | Done        |
-| Instruction   |
-| Inventory     |
-| Mash          |  None!         | N/A            | N/A        | N/A             | Done             | N/A         | Done              |      
-| MashStep      |  Done          | Done           | Done       | Done            | Done             | Done        | Done              |
-| Misc          |  Done          | Done           | Done       | Done            | Done             | Done        |
-| Recipe        |
-| Salt          |
-| Style         |  Done          | Done           | Done       | Done            | Done             | Done        | Done              |
-| Water         |
-| Yeast         |  Done          | Done           | Done       | Done            | Done             | Done        | Done              |
+| Model Class        | Properties etc | DB new columns | DB mapping | BeerXML mapping | BeerJSON mapping | UI (Editor) | Optional Existing |
+| ------------------ | -------------- | -------------- | ---------- | --------------- | ---------------- | ----------- | ----------------- |
+| Boil ‡             |
+| BoilStep ‡         |
+| BrewNote ⹋         |
+| Equipment          |  Done          | Done           | Done       | Done            | Done             | Done        | Done              |
+| Hop                |  Done †        | Done           | Done       | Done            | Done             | Done        |
+| Fermentable        |  Done          | Done           | Done       | Done            | Done             | Done        |
+| Fermentation ‡     |
+| FermentationStep ‡ |
+| Instruction        |
+| Inventory          |
+| Mash               |  None!         | N/A            | N/A        | N/A             | Done             | N/A         | Done              |      
+| MashStep           |  Done          | Done           | Done       | Done            | Done             | Done        | Done              |
+| Misc               |  Done          | Done           | Done       | Done            | Done             | Done        |
+| Recipe             |
+| Salt               |
+| Style              |  Done          | Done           | Done       | Done            | Done             | Done        | Done              |
+| Water              |
+| Yeast              |  Done          | Done           | Done       | Done            | Done             | Done        | Done              |
 
 ### Notes
 * "Optional Existing" means make existing required parameters optional when they are already optional in BeerXML
