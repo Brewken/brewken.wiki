@@ -17,7 +17,7 @@ This is a temporary page to help me track progress mostly on some of the turn-th
 | BoilStep ‡         |  Done          | Done           | Done       |
 | BrewNote ⹋         |
 | Equipment          |  Done          | Done           | Done       | Done            | Done             | Done        | Done              |
-| Hop                |  Done †        | Done           | Done       | Done            | Done             | Done        |
+| Hop                |  Done †        | Done           | Done       | Done            | Done             | Done        | Done              |
 | Fermentable        |  Done          | Done           | Done       | Done            | Done             | Done        |
 | Fermentation ‡     |  Done          | Done           | Done       |
 | FermentationStep ‡ |  Done          | Done           | Done       |
