@@ -9,6 +9,12 @@ This is a temporary page to help me track progress mostly on some of the turn-th
 - Finish `JsonRecord::loadChildRecords` so it can load records generically
 - Create `MashTableModel` to replace `NamedMashEditor`, and merge `NamedMashEditor` with `MashEditor`.  Change code that uses `Mash::tunTemp_c` etc to look at `Equipment` if `Mash` fields not set.  Then retire `From Equipment` button.
 - Default all `Mash` instances to having a name, even if it is just `Mash for recipeName`.
+- Create new "recipe addition" classes to replace "child is use of" idiom in existing code:
+   - `RecipeAdditionHop`
+   - `RecipeAdditionFermentable`
+   - `RecipeAdditionMisc`
+   - `RecipeAdditionYeast`
+
 
 ### Turn-the-handle
 | Model Class        | Properties etc | DB new columns | DB mapping | BeerXML mapping | BeerJSON mapping | UI (Editor) | Optional Existing |
