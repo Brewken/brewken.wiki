@@ -1,4 +1,26 @@
 ## Basics of compiling and running the code
+
+The recommended way to build is with Meson.  However, we do also support CMake (see below).
+
+### Building with Meson
+Assuming you are in the top-level directory, run the following commands to build and install locally:
+
+    $ cd mbuild
+    $ meson compile
+    ...
+    $ sudo meson install
+
+Every once in a while, you may see the following error when running `meson compile`:
+
+    ninja: build stopped: Error writing to build log: Permission denied.
+
+The fix is simple:
+
+    rm .ninja_*
+
+Then run the `meson compile` command again.
+
+### Building with CMake
 CMake generates a Makefile (created in the `build` directory by the `configure` script), so you normally use make to invoke the build:
 
     $ cd build
