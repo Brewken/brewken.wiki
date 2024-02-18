@@ -32,14 +32,14 @@ This is a temporary page to help me track progress mostly on some of the turn-th
 ### Turn-the-handle
 | Model Class        | Properties etc | DB new columns | DB mapping | BeerXML mapping | BeerJSON mapping | UI (Editor) | Optional Existing |
 | ------------------ | -------------- | -------------- | ---------- | --------------- | ---------------- | ----------- | ----------------- |
-| Boil ‡             |  Done          | Done           | Done       |
-| BoilStep ‡         |  Done          | Done           | Done       |
+| Boil ‡             |  Done          | Done           | Done       |                 | Done             |
+| BoilStep ‡         |  Done          | Done           | Done       |                 | Done             |
 | BrewNote ⹋         |
 | Equipment          |  Done          | Done           | Done       | Done            | Done             | Done        | Done              |
 | Hop                |  Done †        | Done           | Done       | Done            | Done             | Done        | Done              |
 | Fermentable        |  Done          | Done           | Done       | Done            | Done             | Done        |
-| Fermentation ‡     |  Done          | Done           | Done       |
-| FermentationStep ‡ |  Done          | Done           | Done       |
+| Fermentation ‡     |  Done          | Done           | Done       |                 | Done             |
+| FermentationStep ‡ |  Done          | Done           | Done       |                 | Done             |
 | Instruction        |
 | Inventory          |
 | Mash               |  None!         | N/A            | N/A        | N/A             | Done             | N/A         | Done              |      
