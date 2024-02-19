@@ -1,17 +1,17 @@
 This is a temporary page to help me track progress mostly on some of the turn-the-handle parts of BeerJSON.
 
 ### Bugs on Recipe Export/Import round trip of American Barleywine
-- OG and FG set to 1.000
+- OG and FG are changed
 - Equipment not set
 - Batch size bar not set (but boil size is)
-- Boil time is 0
+- ~~Boil time is 0~~
 - ~~Target boil size is 0~~
 - IBU is completely wrong (281.55 instead of 0.91)
 - Color is slightly wrong (18.6 instead of 17.5)
-- Fermentable additions all have yield 0.0%
-- Calories / 12oz is 0
+- ~~Fermentable additions all have yield 0.0%~~
+- Calories / 12oz is changed
 - Extras > Temps are all 0
-- ABV is 0
+- ABV is changed
 
 ### Core
 - ~~Finish `JsonRecord::toJson` so it can handle writing arrays~~ DONE
