@@ -1,6 +1,7 @@
 This is a temporary page to help me track progress mostly on some of the turn-the-handle parts of BeerJSON.
 
 ### Bugs on Recipe Export/Import round trip of American Barleywine
+I think most of these stem from the difference between FermentableBase and Fermentable.  Need to fix how we handle the difference on import.
 - OG and FG are changed slightly
 - ~~Equipment not set~~ By design with BeerJSON
 - Batch size bar not set (but boil size is)
