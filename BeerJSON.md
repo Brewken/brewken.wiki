@@ -33,23 +33,23 @@ I think most of these stem from the difference between FermentableBase and Ferme
 ### Turn-the-handle
 | Model Class        | Properties etc | DB new columns | DB mapping | BeerXML mapping | BeerJSON mapping | UI (Editor) | Optional Existing |
 | ------------------ | -------------- | -------------- | ---------- | --------------- | ---------------- | ----------- | ----------------- |
-| Boil ‡             |  Done          | Done           | Done       |                 | Done             |
-| BoilStep ‡         |  Done          | Done           | Done       |                 | Done             |
+| Boil ‡             |  Done          | Done           | Done       | Done            | Done             | Mostly      | N/A               |
+| BoilStep ‡         |  Done          | Done           | Done       | N/A             | Done             | Mostly      | N/A               |
 | BrewNote ⹋         |
 | Equipment          |  Done          | Done           | Done       | Done            | Done             | Done        | Done              |
 | Hop                |  Done †        | Done           | Done       | Done            | Done             | Done        | Done              |
 | Fermentable        |  Done          | Done           | Done       | Done            | Done             | Done        |
 | Fermentation ‡     |  Done          | Done           | Done       |                 | Done             |
 | FermentationStep ‡ |  Done          | Done           | Done       |                 | Done             |
-| Instruction        |
+| Instruction ⹋      |
 | Inventory          |
 | Mash               |  None!         | N/A            | N/A        | N/A             | Done             | N/A         | Done              |      
 | MashStep           |  Done          | Done           | Done       | Done            | Done             | Done        | Done              |
 | Misc               |  Done          | Done           | Done       | Done            | Done             | Done        |
-| Recipe             |
-| Salt               |
+| Recipe             |  Done          | Done           | Done       | Done            | Done             | Done        |
+| Salt ⹋             |
 | Style              |  Done          | Done           | Done       | Done            | Done             | Done        | Done              |
-| Water              |
+| Water              |  Done          | Done           | Done       | Done            | Done             | Done        |
 | Yeast              |  Done          | Done           | Done       | Done            | Done             | Done        | Done              |
 
 ### Notes
