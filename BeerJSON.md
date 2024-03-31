@@ -2,17 +2,17 @@ This is a temporary page to help me track progress mostly on some of the turn-th
 
 ### Bugs on Recipe Export/Import round trip of American Barleywine
 I think most of these stem from the difference between FermentableBase and Fermentable.  Need to fix how we handle the difference on import.
-- OG and FG are changed slightly
+- ~~OG and FG are changed slightly~~ Fixed
 - ~~Equipment not set~~ By design with BeerJSON
-- Batch size bar not set (but boil size is)
+- ~~Batch size bar not set (but boil size is)~~ Fixed
 - ~~Boil time is 0~~ Fixed
 - ~~Target boil size is 0~~ Fixed
-- IBU is slightly changed
-- ~~Color is slightly wrong~~
-- ~~Fermentable additions all have yield 0.0%~~
-- Calories / 12oz is changed
+- ~~IBU is slightly changed~~ Fixed
+- ~~Color is slightly wrong~~ Fixed
+- ~~Fermentable additions all have yield 0.0%~~ Fixed
+- ~~Calories / 12oz is changed~~ Fixed
 - Extras > Temps are all 0
-- ABV is changed
+- ~~ABV is changed~~ Fixed
 
 ### Core
 - ~~Finish `JsonRecord::toJson` so it can handle writing arrays~~ DONE
