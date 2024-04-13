@@ -49,7 +49,7 @@ Most of these stemmed from the difference between FermentableBase and Fermentabl
 | Recipe             |  Done          | Done           | Done       | Done            | Done             | Done        |
 | Salt ⹋             |
 | Style              |  Done          | Done           | Done       | Done            | Done             | Done        | Done              |
-| Water              |  Done          | Done           | Done       | Done            | Done             | Done        |
+| Water              |  Done          | Done           | Done       | Done            | Done             | Done        | Done              |
 | Yeast              |  Done          | Done           | Done       | Done            | Done             | Done        | Done              |
 
 ### Notes
