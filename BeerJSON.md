@@ -39,13 +39,13 @@ Most of these stemmed from the difference between FermentableBase and Fermentabl
 | Equipment          |  Done          | Done           | Done       | Done            | Done             | Done        | Done              |
 | Hop                |  Done †        | Done           | Done       | Done            | Done             | Done        | Done              |
 | Fermentable        |  Done          | Done           | Done       | Done            | Done             | Done        | Done              |
-| Fermentation ‡     |  Done          | Done           | Done       |                 | Done             |
-| FermentationStep ‡ |  Done          | Done           | Done       |                 | Done             |
+| Fermentation ‡     |  Done          | Done           | Done       |                 | Done             |             | N/A               |
+| FermentationStep ‡ |  Done          | Done           | Done       |                 | Done             |             | N/A               |
 | Instruction ⹋      |
 | Inventory          |
 | Mash               |  None!         | N/A            | N/A        | N/A             | Done             | N/A         | Done              |      
 | MashStep           |  Done          | Done           | Done       | Done            | Done             | Done        | Done              |
-| Misc               |  Done          | Done           | Done       | Done            | Done             | Done        |
+| Misc               |  Done          | Done           | Done       | Done            | Done             | Done        | None!             |
 | Recipe             |  Done          | Done           | Done       | Done            | Done             | Done        |
 | Salt ⹋             |
 | Style              |  Done          | Done           | Done       | Done            | Done             | Done        | Done              |
