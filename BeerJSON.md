@@ -38,7 +38,7 @@ Most of these stemmed from the difference between FermentableBase and Fermentabl
 | BrewNote ⹋         |
 | Equipment          |  Done          | Done           | Done       | Done            | Done             | Done        | Done              |
 | Hop                |  Done †        | Done           | Done       | Done            | Done             | Done        | Done              |
-| Fermentable        |  Done          | Done           | Done       | Done            | Done             | Done        |
+| Fermentable        |  Done          | Done           | Done       | Done            | Done             | Done        | Done              |
 | Fermentation ‡     |  Done          | Done           | Done       |                 | Done             |
 | FermentationStep ‡ |  Done          | Done           | Done       |                 | Done             |
 | Instruction ⹋      |
