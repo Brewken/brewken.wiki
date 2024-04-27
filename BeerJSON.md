@@ -46,7 +46,7 @@ Most of these stemmed from the difference between FermentableBase and Fermentabl
 | Mash               |  None!         | N/A            | N/A        | N/A             | Done             | N/A         | Done              |      
 | MashStep           |  Done          | Done           | Done       | Done            | Done             | Done        | Done              |
 | Misc               |  Done          | Done           | Done       | Done            | Done             | Done        | None!             |
-| Recipe             |  Done          | Done           | Done       | Done            | Done             | Done        |
+| Recipe             |  Done          | Done           | Done       | Done            | Done             | Done        | Done              |
 | Salt ⹋             |
 | Style              |  Done          | Done           | Done       | Done            | Done             | Done        | Done              |
 | Water              |  Done          | Done           | Done       | Done            | Done             | Done        | Done              |
