@@ -20,16 +20,18 @@ On Linux, the script will ask for your password in order to execute `sudo apt in
 
 ### Manually installing other dependencies
 If you prefer, then, instead of running `./bt setup all`, you can install the dependencies manually.  You'll need:
-* [CMake](https://cmake.org/) version 3.16 or newer
+* [Meson](https://mesonbuild.com)
+* [CMake](https://cmake.org/)
 * [Git](https://git-scm.com/)
-* [Boost](https://www.boost.org/) version 1.79 or newer
+* [Boost](https://www.boost.org/)
 * [Xerces-C++](https://xerces.apache.org/xerces-c/)
 * [Xalan-C++](https://xml.apache.org/xalan-c/)
 * [Doxygen](https://www.doxygen.nl/) to build the HTML documentation from special comments in the source code
-* [Qt](https://www.qt.io/develop) development libraries (version 5.9.5 or newer).  However, note that we have not _yet_ made all the code changes required to use Qt 6, so we recommend sticking with Qt 5 for now. 
+* [Qt](https://www.qt.io/develop) 
 
 On Debian systems like Ubuntu, you can install all the above (except Boost -- see below) by installing the following packages (with `sudo apt install` or similar):
 
+* `meson`
 * `cmake`
 * `doxygen`
 * `git`
@@ -55,7 +57,7 @@ If you want to build the install packages (rather than just install locally with
 
 (The following are no longer needed, though you may see reference to them in old comments: ~qt5-default~, ~libqt5webkit5-dev~)
 
-We need a recent version of **Boost**, ie Boost 1.79 or newer, to use Boost.JSON.  For **Windows** and **Mac** this is fine if you are installing from [MSYS2](https://packages.msys2.org/package/mingw-w64-x86_64-boost) or [Homebrew](https://formulae.brew.sh/formula/boost) respectively.  Unfortunately, as of late-2022, many **Linux** distros provide only older versions of Boost (eg, Ubuntu 20.04.3 LTS offers Boost 1.71, as can be seen by running `dpkg -s libboost-dev | grep 'Version'`).
+We need a recent version of **Boost**, ie Boost 1.82 or newer, to use Boost.JSON.  For **Windows** and **Mac** this is fine if you are installing from [MSYS2](https://packages.msys2.org/package/mingw-w64-x86_64-boost) or [Homebrew](https://formulae.brew.sh/formula/boost) respectively.  Unfortunately, as of late-2022, many **Linux** distros provide only older versions of Boost (eg, Ubuntu 20.04.3 LTS offers Boost 1.71, as can be seen by running `dpkg -s libboost-dev | grep 'Version'`).
 
 To manually install the latest version of Boost from source, first uninstall any old version installed via your distro (eg, on Ubuntu, this means `sudo apt remove libboost-all-dev`), then follow the instructions at [boost.org](https://www.boost.org/more/getting_started/index.html).  It's best to leave the default install location: headers in the `boost` subdirectory `/usr/local/include` and libraries in `/usr/local/lib`.   (It might initially seem a good idea to put things in the same place as the distro packages, ie running `./bootstrap.sh --prefix=/usr` to put headers in /usr/include and libraries in /usr/lib.  However, this will mean that Meson cannot find the manually-installed Boost, even though it can find distro-installed Boost in this location.) Eg, for Boost 1.80 on Linux, this means the following:
 
