@@ -18,7 +18,7 @@ Most of these stemmed from the difference between FermentableBase and Fermentabl
 - ~~Finish `JsonRecord::toJson` so it can handle writing arrays~~ DONE
 - ~~Extend `JsonXPath` so it can handle named array elements such as `equipment_items[form="Mash Tun"]`~~ DONE
 - ~~Extend `JsonXPath` to do the calling to Boost.JSON so that we replace direct calls to `find_pointer`.  Possibly use new `set_at_pointer` function too.~~ DONE
-- Upgrade our copy of the BeerJSON schema to the 1.0.2 release at https://github.com/beerjson/beerjson/releases/tag/v1.0.2.  (Only small changes.)
+- ~~Upgrade our copy of the BeerJSON schema to the 1.0.2 release at https://github.com/beerjson/beerjson/releases/tag/v1.0.2.  (Only small changes.)~~
 - Finish tidying up `XxxTableModel` classes (remove `BtTableModelData` and fix `WaterTableModel`)
 - ~~Finish `JsonRecord::loadChildRecords` so it can load records generically~~
 - Create `MashTableModel` to replace `NamedMashEditor`, and merge `NamedMashEditor` with `MashEditor`.  Change code that uses `Mash::tunTemp_c` etc to look at `Equipment` if `Mash` fields not set.  Then retire `From Equipment` button.
